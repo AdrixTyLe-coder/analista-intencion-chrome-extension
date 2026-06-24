@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <style>
+        body {
+            width: 320px;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            padding: 18px;
+            margin: 0;
+            background-color: #0D0F11; /* Rich Black */
+            color: #F1F7F6; /* Anti-Flash White */
+        }
+        h3 {
+            color: #00DF81; /* Caribbean Green */
+            margin-top: 0;
+            font-size: 16px;
+            letter-spacing: 0.5px;
+        }
+        .campo-grupo {
+            margin-bottom: 15px;
+        }
+        label {
+            display: block;
+            font-size: 11px;
+            color: #2CC295; /* Mountain Meadow */
+            margin-bottom: 5px;
+            font-weight: 600;
+        }
+        input {
+            width: 93%;
+            padding: 10px;
+            background-color: #032221; /* Dark Green */
+            border: 1px solid #17876D;
+            border-radius: 4px;
+            color: #F1F7F6;
+            font-size: 12px;
+        }
+        input:focus {
+            outline: none;
+            border-color: #00DF81;
+        }
+        button {
+            width: 100%;
+            padding: 12px;
+            background-color: #00DF81;
+            border: none;
+            color: #0D0F11;
+            font-weight: bold;
+            font-size: 13px;
+            cursor: pointer;
+            border-radius: 4px;
+            transition: background 0.2s;
+        }
+        button:hover {
+            background-color: #2CC295;
+        }
+    </style>
+</head>
+<body>
+    <h3>⚡ Analista de Intención</h3>
+    
+    <div class="campo-grupo">
+        <label for="apiKey">GROQ API KEY (100% GRATUITA)</label>
+        <input type="password" id="apiKey" placeholder="gsk_...">
+    </div>
+
+    <button id="btnAnalizar">Analizar con IA</button>
+    
+    <script src="popup.js"></script>
+</body>
+</html>
