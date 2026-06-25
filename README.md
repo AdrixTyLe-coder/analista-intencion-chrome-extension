@@ -1,6 +1,6 @@
 # ⚡ Analista de Intención IA - Chrome Extension
 
-Una extensión premium de Google Chrome diseñada bajo una estética **luxury minimalist (Rich Black & Caribbean Green)** que extrae el texto de cualquier página web o correo electrónico (Gmail) para analizar de forma crítica la intención real del emisor y ofrecer un resumen ejecutivo sin rodeos utilizando IA de alta velocidad.
+Una extensión premium de Google Chrome diseñada bajo una estética **minimalista** que extrae el texto de cualquier página web o correo electrónico (Gmail) para analizar de forma crítica la intención real del emisor y ofrecer un resumen ejecutivo sin rodeos utilizando IA de alta velocidad.
 
 ![Vista previa del Analista IA](screenshot.png)
 
@@ -8,7 +8,7 @@ Una extensión premium de Google Chrome diseñada bajo una estética **luxury mi
 
 - 🧠 **Detección de Intención Crítica:** Identifica dobles intenciones, urgencias corporativas falsas o tonos persuasivos ocultos tras el texto.
 - 📉 **Resumen al Grano:** Condensa correos kilométricos en un bloque fluido y coloquial de 4-5 líneas legibles.
-- 📍 **Puntos Clave Estéticos:** Extrae las 5 acciones prioritarias formateadas con separadores de alta fidelidad (`—`).
+- 📍 **Puntos Clave Estéticos:** Extrae las 5 acciones prioritarias.
 - 🎛️ **Interfaz Avanzada (UI/UX):** Panel flotante inyectado dinámicamente con aislamiento de estilos CSS (anti-interferencias), comportamiento de arrastre (*drag*) y redimensión adaptativa nativa (*resize*).
 
 ## 🛠️ Stack Tecnológico
